@@ -1,1 +1,1 @@
-Welcome to the Dragonboard410-Camera wiki!
+Welcome to the Dragonboard410c-Camera wiki!
