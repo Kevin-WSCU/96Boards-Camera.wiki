@@ -1,1 +1,0 @@
-ov5640 camera module for Dragonboard410c,based on AiStarVsion MIPI Adapter board
