@@ -1,1 +1,1 @@
-[AiStarVsion](https://goo.gl/photos/w1DDzu79DD3QyT5K8)
+[AiStarVsion MIPI Adapter Board](https://goo.gl/photos/w1DDzu79DD3QyT5K8)
